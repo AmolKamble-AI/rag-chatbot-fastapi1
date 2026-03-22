@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+langchain
+pymupdf
+python-multipart
+passlib[bcrypt]
+python-jose
+sqlalchemy
+psycopg2-binary
